@@ -1,0 +1,83 @@
+[
+
+  {
+    "id": "1",
+    "judul": "Aplikasi Manajemen Tugas Kuliah",
+    "kategori": "Produktivitas",
+    "teknologi": "React, Node.js, MongoDB",
+    "tahun": "2024",
+    "tautan": "https://github.com/username/manajemen-tugas-kuliah"
+  },
+  {
+    "id": "2",
+    "judul": "Katalog Resep Masakan Nusantara",
+    "kategori": "Kuliner",
+    "teknologi": "Next.js, Tailwind CSS, Firebase",
+    "tahun": "2024",
+    "tautan": "https://github.com/username/katalog-resep-nusantara"
+  },
+  {
+    "id": "3",
+    "judul": "Dashboard Pencatat Keuangan Mahasiswa",
+    "kategori": "Keuangan",
+    "teknologi": "Vue.js, Chart.js, Laravel",
+    "tahun": "2024",
+    "tautan": "https://github.com/username/dashboard-keuangan-mahasiswa"
+  },
+  {
+    "id": "4",
+    "judul": "Website Toko Online UMKM Lokal",
+    "kategori": "E-Commerce",
+    "teknologi": "Laravel, MySQL, Bootstrap",
+    "tahun": "2023",
+    "tautan": "https://github.com/username/toko-online-umkm"
+  },
+  {
+    "id": "5",
+    "judul": "Aplikasi Jadwal Kuliah dan Reminder",
+    "kategori": "Produktivitas",
+    "teknologi": "Flutter, Firebase, Local Notifications",
+    "tahun": "2023",
+    "tautan": "https://github.com/username/jadwal-kuliah-reminder"
+  },
+  {
+    "id": "6",
+    "judul": "Portal Perpustakaan Mini",
+    "kategori": "Pendidikan",
+    "teknologi": "PHP, MySQL, Bootstrap",
+    "tahun": "2023",
+    "tautan": "https://github.com/username/portal-perpustakaan-mini"
+  },
+  {
+    "id": "7",
+    "judul": "Aplikasi Cuaca dan Prakiraan Harian",
+    "kategori": "Utilitas",
+    "teknologi": "JavaScript, OpenWeather API, CSS",
+    "tahun": "2024",
+    "tautan": "https://github.com/username/aplikasi-cuaca-harian"
+  },
+  {
+    "id": "8",
+    "judul": "Platform Booking Lapangan Olahraga",
+    "kategori": "Layanan",
+    "teknologi": "React, Express.js, PostgreSQL",
+    "tahun": "2025",
+    "tautan": "https://github.com/username/booking-lapangan-olahraga"
+  },
+  {
+    "id": "9",
+    "judul": "Aplikasi Catatan Belajar dengan Tag dan Pencarian",
+    "kategori": "Pendidikan",
+    "teknologi": "React Native, SQLite, Fuse.js",
+    "tahun": "2025",
+    "tautan": "https://github.com/username/catatan-belajar-tag"
+  },
+  {
+    "id": "10",
+    "judul": "Website Portofolio Interaktif Mahasiswa",
+    "kategori": "Portofolio",
+    "teknologi": "HTML, CSS, JavaScript, GSAP",
+    "tahun": "2025",
+    "tautan": "https://github.com/username/portofolio-interaktif"
+  }
+]
