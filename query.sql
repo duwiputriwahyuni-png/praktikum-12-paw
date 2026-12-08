@@ -16,3 +16,11 @@ SELECT m.id, mk.id, 3
 FROM mahasiswa m, matkul mk
 WHERE m.nim = '124140049'
   AND mk.kode IN ('IF25-22014', 'IF25-21012', 'IF25-22017');
+
+-- Bagian 1 Soal 3: KRS lengkap semester 3, JOIN tiga tabel
+SELECT m.nama AS mahasiswa, mk.kode, mk.nama AS mata_kuliah, mk.sks, k.semester
+FROM krs k
+JOIN mahasiswa m ON m.id = k.mahasiswa_id
+JOIN matkul mk ON mk.id = k.matkul_id
+WHERE k.semester = 3
+ORDER BY m.nama, mk.nama;
