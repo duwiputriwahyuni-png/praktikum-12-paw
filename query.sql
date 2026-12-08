@@ -8,3 +8,11 @@
 --   psql -d krs_124140049 -f seed.sql
 -- schema.sql membuat tabel mahasiswa, matkul, dan krs;
 -- seed.sql mengisi 3 mahasiswa, 5 mata kuliah, dan 6 baris KRS semester 3.
+
+-- Bagian 1 Soal 2: tambahkan diri sendiri, ambil tiga mata kuliah semester 3
+INSERT INTO mahasiswa (nim, nama) VALUES ('124140049', 'Duwi Putri Wahyuni');
+INSERT INTO krs (mahasiswa_id, matkul_id, semester)
+SELECT m.id, mk.id, 3
+FROM mahasiswa m, matkul mk
+WHERE m.nim = '124140049'
+  AND mk.kode IN ('IF25-22014', 'IF25-21012', 'IF25-22017');
